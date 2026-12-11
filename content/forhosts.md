@@ -1,4 +1,4 @@
 ---
 type: redirect
-target: https://digital-earths-global-hackathon.github.io
+target: https://hk25.km-scale.org/planning/
 ---
